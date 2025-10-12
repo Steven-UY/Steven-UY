@@ -17,6 +17,7 @@ about_me_dev_style = {
     'socials': {
         'linkedin': 'https://www.linkedin.com/in/steven-c-uy/',
         'email': 'steven.uy10@gmail.com',
+        'leetcode': 'https://leetcode.com/u/steven-uy/'
     }
 }
 ```
