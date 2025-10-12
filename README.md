@@ -12,6 +12,7 @@ about_me_dev_style = {
     },
     'working_on': 'getting to 200 leetcode problems',
     'reading': 'Designing Data Intensive Applications',
+    'hobies': 'Jiu-Jitsu, Cooking, Reading and Rotting'
     'socials': {
         'linkedin': 'https://www.linkedin.com/in/steven-c-uy/',
         'email': 'steven.uy10@gmail.com',
