@@ -1,5 +1,4 @@
 ## Hi there 👋
----
 ```python
 about_me_dev_style = {
     'name': {
@@ -19,7 +18,6 @@ about_me_dev_style = {
     }
 }
 ```
-___
 
 ### "If you think about something long enough, you cross that line of understanding."
 #### - June Huh 
