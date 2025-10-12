@@ -21,9 +21,9 @@ about_me_dev_style = {
 ```
 ___
 
-## Random Quote ✍️
+## "If you think about something long enough, you cross that line of understanding."
+### - June Huh
 
-"If you think about something long enough, you cross that line of understanding."
 
 
 
