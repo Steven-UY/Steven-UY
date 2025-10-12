@@ -19,6 +19,7 @@ about_me_dev_style = {
     }
 }
 ```
+---
 
 <h3 align="center">
   "If you think about something long enough, you cross that line of understanding."
