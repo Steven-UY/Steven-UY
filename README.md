@@ -20,10 +20,12 @@ about_me_dev_style = {
 }
 ```
 
-<blockquote style="text-align: center;">
-  <p>"If you think about something long enough, you cross that line of understanding."</p>
-  <footer>— June Huh</footer>
-</blockquote>
+<h3 align="center">
+  "If you think about something long enough, you cross that line of understanding."
+</h3>
+<p align="center">
+  — <em>June Huh</em>
+</p>
 
 
 
