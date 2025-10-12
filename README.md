@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi I'm Steven! 💫
 ```python
 about_me_dev_style = {
     'name': {
