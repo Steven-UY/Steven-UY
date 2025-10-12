@@ -25,7 +25,7 @@ about_me_dev_style = {
   "If you think about something long enough, you cross that line of understanding."
 </h3>
 <p align="center">
-  — <em>June Huh</em>
+  — <em><a href="https://en.wikipedia.org/wiki/June_Huh">June Huh</a></em>
 </p>
 
 
