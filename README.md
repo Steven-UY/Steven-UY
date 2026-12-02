@@ -1,27 +1,5 @@
-## Hi I'm Steven! 💫
-```python
-about_me_dev_style = {
-    'name': {
-        'first': 'Steven',
-        'last': 'Uy',
-        'pronouns': 'he/him/his',
-    },
-    'experience': {
-        'prev': 'Data Engineer intern',
-        'prev': 'Software Engineer intern'
-    },
-    'working_on': 'getting to 200 leetcode problems',
-    'reading': 'Designing Data Intensive Applications',
-    'hobies': 'Jiu-Jitsu, cooking, reading, rotting on socials',
-    'likes': 'a good film, good company, a warm sunny day',
-    'socials': {
-        'linkedin': 'https://www.linkedin.com/in/steven-c-uy/',
-        'email': 'steven.uy10@gmail.com',
-        'leetcode': 'https://leetcode.com/u/steven-uy/'
-    }
-}
-```
----
+![Uploading Screenshot 2026-12-02 at 9.45.33 pm.png…]()
+
 
 <h3 align="center">
   "If you think about something long enough, you cross that line of understanding."
