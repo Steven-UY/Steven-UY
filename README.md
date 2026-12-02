@@ -1,14 +1,6 @@
 ![Uploading Screenshot 2026-12-02 at 9.45.33 pm.png…]()
 
 
-<h3 align="center">
-  "If you think about something long enough, you cross that line of understanding."
-</h3>
-<p align="center">
-  — <em><a href="https://en.wikipedia.org/wiki/June_Huh">June Huh</a></em>
-</p>
-
-
 
 
 
